@@ -1,0 +1,14 @@
+# pnpm 11+: dependency install scripts (allowBuilds). Root-only workspace.
+# The package.json "pnpm" field is not read in pnpm 11 — settings belong here.
+packages:
+  - .
+  - ../ting-shared-entity/packages/shared-entities
+allowBuilds:
+  '@ting/shared-entities': true
+  '@ting/finance-service': true
+  sharp: true
+  '@firebase/util': set this to true or false
+  '@nestjs/core': set this to true or false
+  '@scarf/scarf': set this to true or false
+  protobufjs: set this to true or false
+  unrs-resolver: set this to true or false
